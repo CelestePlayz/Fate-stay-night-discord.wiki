@@ -1,0 +1,2 @@
+Welcome to the Fate-stay-night-discord wiki!
+This is our official github page for our discord server! Here, we will be doing a lot of stuff that discord cannot allow us to do. All mod applications will be on here and special events. 
